@@ -2,6 +2,13 @@
 ```
 pip install elasticsearch
 ```
+## download dataset
+```
+mkdir data && cd data
+mkdir datasets && cd datasets
+wget https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json
+wget https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json
+```
 
 ## preprocess
 ```
