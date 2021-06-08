@@ -20,4 +20,5 @@ wget https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json
 ```
 export PYTHONPATH=`pwd`
 python scripts/reader/preprocess.py data/datasets data/datasets --split train-v1.1 --tokenizer spacy
+python scripts/reader/preprocess.py data/datasets data/datasets --split dev-v1.1 --tokenizer spacy
 ```
