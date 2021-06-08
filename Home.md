@@ -8,6 +8,7 @@ Run this once.
 python -m spacy download en
 ```
 
+## Squad v1.1
 ### download dataset
 ```
 mkdir data && cd data
@@ -36,4 +37,12 @@ python scripts/reader/train.py --embedding-file glove.840B.300d.txt --tune-parti
 06/08/2021 01:42:57 PM: [ train valid unofficial: Epoch = 39 | start = 81.38 | end = 85.01 | exact = 73.87 | examples = 10016 | valid time = 10.11 (s) ]
 06/08/2021 01:43:04 PM: [ dev valid unofficial: Epoch = 39 | start = 72.59 | end = 74.96 | exact = 65.60 | examples = 10570 | valid time = 7.24 (s) ]
 06/08/2021 01:43:12 PM: [ dev valid official: Epoch = 39 | EM = 68.93 | F1 = 78.20 | examples = 10570 | valid time = 7.92 (s) ]
+```
+
+## KorQuAD v1.0
+
+### preprocess
+```
+export PYTHONPATH=`pwd`
+python scripts/reader/preprocess.py data/datasets/KorQuAD data/datasets/KorQuAD --split KorQuAD_v1.0_train --tokenizer spacy
 ```
