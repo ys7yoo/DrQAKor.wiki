@@ -45,4 +45,6 @@ python scripts/reader/train.py --embedding-file glove.840B.300d.txt --tune-parti
 ```
 export PYTHONPATH=`pwd`
 python scripts/reader/preprocess.py data/datasets/KorQuAD data/datasets/KorQuAD --split KorQuAD_v1.0_train --tokenizer spacy
+python scripts/reader/preprocess.py data/datasets/KorQuAD data/datasets/KorQuAD --split KorQuAD_v1.0_dev --tokenizer spacy
+
 ```
