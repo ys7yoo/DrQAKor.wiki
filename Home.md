@@ -1,4 +1,4 @@
-## packages 
+### Install packages 
 ```
 pip install elasticsearch
 ```
@@ -8,7 +8,7 @@ Run this once.
 python -m spacy download en
 ```
 
-## download dataset
+### download dataset
 ```
 mkdir data && cd data
 mkdir datasets && cd datasets
@@ -17,7 +17,7 @@ wget https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json
 wget https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json
 ```
 
-## preprocess
+### preprocess
 ```
 export PYTHONPATH=`pwd`
 python scripts/reader/preprocess.py data/datasets/SQuAD-v1.1 data/datasets/SQuAD-v1.1 --split train-v1.1 --tokenizer spacy
@@ -25,7 +25,7 @@ python scripts/reader/preprocess.py data/datasets/SQuAD-v1.1 data/datasets/SQuAD
 ```
 
 
-## Train
+### train
 ```
 python scripts/reader/train.py --embedding-file glove.840B.300d.txt --tune-partial 1000
 ```
