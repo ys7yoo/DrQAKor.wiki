@@ -2,6 +2,12 @@
 ```
 pip install elasticsearch
 ```
+
+Run this once.
+```
+python -m spacy download en
+```
+
 ## download dataset
 ```
 mkdir data && cd data
